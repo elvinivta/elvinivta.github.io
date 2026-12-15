@@ -1,0 +1,102 @@
+[
+  {
+    "id": "ai-chat-assistant",
+    "name": { "sv": "AI-chatassistent", "en": "AI Chat Assistant" },
+    "summary": {
+      "sv": "Utforskning av hur en personlig AI-assistent kan hjälpa användare att kommunicera och organisera information.",
+      "en": "An exploration of how a personal AI assistant could help users communicate and organize information."
+    },
+    "status": { "sv": "Pågående utforskning", "en": "In exploration" },
+    "year": "",
+    "cardImage": "",
+    "heroImage": "",
+    "sections": [
+      {
+        "type": "text",
+        "title": { "sv": "Projektöversikt", "en": "Project overview" },
+        "content": {
+          "body": {
+            "sv": "AI-chatassistent är ett pågående personligt projekt inom samtalsgränssnitt och AI-assisterad användning. Projektbeskrivningen kompletteras allt eftersom arbetets mål och resultat definieras tydligare.",
+            "en": "AI Chat Assistant is an ongoing personal project exploring conversational interfaces and AI-assisted use. The project description will be expanded as its goals and outcomes become better defined."
+          }
+        }
+      },
+      {
+        "type": "callout",
+        "title": { "sv": "Nuvarande läge", "en": "Current status" },
+        "content": {
+          "text": {
+            "sv": "Projektet är i utforskningsfas. Områdena nedan beskriver sådant som undersöks — inte färdiga funktioner.",
+            "en": "The project is in an exploration phase. The areas below describe what is being considered, not completed features."
+          }
+        }
+      },
+      {
+        "type": "features",
+        "title": { "sv": "Möjliga områden", "en": "Possible areas" },
+        "content": {
+          "items": [
+            { "sv": "Samtalsgränssnitt", "en": "Conversational interface" },
+            { "sv": "Hantering av användarfrågor", "en": "User prompt handling" },
+            { "sv": "Ansvarsfull informationshantering", "en": "Responsible information handling" }
+          ]
+        }
+      },
+      {
+        "type": "timeline",
+        "title": { "sv": "Utveckling", "en": "Development" },
+        "content": { "items": [] }
+      }
+    ]
+  },
+  {
+    "id": "purchase-manager",
+    "name": { "sv": "Inköpshanterare", "en": "Purchase Manager" },
+    "summary": {
+      "sv": "Utforskning av hur inköp, utgifter och beslutsunderlag kan organiseras i ett tydligt gränssnitt.",
+      "en": "An exploration of how purchases, expenses, and decision information could be organized in a clear interface."
+    },
+    "status": { "sv": "Pågående utforskning", "en": "In exploration" },
+    "year": "",
+    "cardImage": "",
+    "heroImage": "",
+    "sections": [
+      {
+        "type": "text",
+        "title": { "sv": "Projektöversikt", "en": "Project overview" },
+        "content": {
+          "body": {
+            "sv": "Inköpshanteraren är en projektidé under utforskning. Den handlar om att strukturera information om inköp och möjliga utgifter. Specifika funktioner och ett färdigt resultat är ännu inte fastställda.",
+            "en": "Purchase Manager is a project concept under exploration. It focuses on organizing information about purchases and possible expenses. Specific features and a finished result have not yet been confirmed."
+          }
+        }
+      },
+      {
+        "type": "features",
+        "title": { "sv": "Utforskningsområden", "en": "Exploration areas" },
+        "content": {
+          "items": [
+            { "sv": "Översiktlig kategorisering", "en": "Clear categorization" },
+            { "sv": "Underlag för köpbeslut", "en": "Support for purchase decisions" },
+            { "sv": "Lättläst status och historik", "en": "Readable status and history" }
+          ]
+        }
+      },
+      {
+        "type": "gallery",
+        "title": { "sv": "Prototypbilder", "en": "Prototype images" },
+        "content": {
+          "items": [
+            { "src": "./assets/images/purchase-manager-prototype-1.jpg", "alt": { "sv": "Plats för projektbild 1", "en": "Project image placeholder 1" }, "caption": { "sv": "Platshållare — skärmbild 1", "en": "Placeholder — screenshot 1" } },
+            { "src": "./assets/images/purchase-manager-prototype-2.jpg", "alt": { "sv": "Plats för projektbild 2", "en": "Project image placeholder 2" }, "caption": { "sv": "Platshållare — skärmbild 2", "en": "Placeholder — screenshot 2" } }
+          ]
+        }
+      },
+      {
+        "type": "timeline",
+        "title": { "sv": "Utveckling", "en": "Development" },
+        "content": { "items": [] }
+      }
+    ]
+  }
+]

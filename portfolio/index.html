@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="sv">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Elvins portfolio">
+    <!-- Update both values when changing the browser tab title. -->
+    <title data-title-sv="Elvin — Portfolio" data-title-en="Elvin — Portfolio">Elvin — Portfolio</title>
+    <link rel="stylesheet" href="./css/base.css">
+    <link rel="stylesheet" href="./css/components.css">
+    <link rel="stylesheet" href="./css/pages.css">
+  </head>
+  <body data-page="home">
+    <!-- main.js adds the shared site navigation here. -->
+    <header class="site-header" data-site-header></header>
+
+    <!-- Main content for the home page. -->
+    <main>
+      <!-- Write copy in both languages; CSS shows the version matching html lang. -->
+      <!-- Introduction and links to the main portfolio areas. -->
+      <section class="hero">
+        <div class="container hero__grid">
+          <div class="hero__copy">
+            <p class="eyebrow localized-copy">
+              <span lang="sv">Personligt arkiv</span>
+              <span lang="en">Personal archive</span>
+            </p>
+            <h1 class="localized-copy">
+              <span lang="sv">Jag utforskar idéer och gör dem till projekt.</span>
+              <span lang="en">I explore ideas and turn them into projects.</span>
+            </h1>
+            <p class="hero__intro localized-copy">
+              <span lang="sv">Jag är Elvin, 15 år, och utforskar entreprenörskap, teknik och hur idéer kan bli till egna projekt.</span>
+              <span lang="en">I'm Elvin, 15, exploring entrepreneurship, technology, and how ideas can become personal projects.</span>
+            </p>
+            <div class="button-row">
+              <a class="button button--primary localized-copy" href="./projects.html">
+                <span lang="sv">Se mina projekt</span>
+                <span lang="en">View my projects</span>
+              </a>
+              <a class="text-link localized-copy" href="./about.html">
+                <span lang="sv">Läs mer om mig</span>
+                <span lang="en">Read about me</span>
+              </a>
+            </div>
+          </div>
+          <figure class="portrait" data-image-frame>
+            <span class="portrait__monogram" aria-hidden="true">E</span>
+            <img class="portrait__image" src="./assets/images/elvin-portrait.jpg" alt="Elvin">
+            <figcaption class="portrait__caption">
+              <span>Elvin</span>
+              <span class="localized-copy">
+                <span lang="sv">15 / Sverige</span>
+                <span lang="en">15 / Sweden</span>
+              </span>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- Project cards are loaded from data/projects.json. -->
+      <section class="section home-projects">
+        <div class="container">
+          <div class="section-heading-row">
+            <div class="section-heading">
+              <p class="eyebrow localized-copy">
+                <span lang="sv">Utvalda projekt</span>
+                <span lang="en">Selected work</span>
+              </p>
+              <h2 class="localized-copy">
+                <span lang="sv">Idéer under utveckling.</span>
+                <span lang="en">Ideas in progress.</span>
+              </h2>
+              <p class="localized-copy">
+                <span lang="sv">Två utforskningar inom teknik och företagande. Öppna ett projekt för att se vad som är känt och vad som fortfarande formas.</span>
+                <span lang="en">Two explorations in technology and business. Open a project to see what is known and what is still taking shape.</span>
+              </p>
+            </div>
+            <a class="text-link localized-copy" href="./projects.html">
+              <span lang="sv">Alla projekt</span>
+              <span lang="en">All projects</span>
+            </a>
+          </div>
+          <div class="project-grid" data-project-grid></div>
+        </div>
+      </section>
+
+      <section class="home-about">
+        <div class="container home-about__grid">
+          <div class="home-about__copy">
+            <p class="eyebrow localized-copy">
+              <span lang="sv">Bakom projekten</span>
+              <span lang="en">Behind the projects</span>
+            </p>
+            <h2 class="localized-copy">
+              <span lang="sv">Nyfikenhet är min utgångspunkt.</span>
+              <span lang="en">Curiosity is where I start.</span>
+            </h2>
+            <p class="localized-copy">
+              <span lang="sv">Jag heter Elvin. Jag är 15 år och intresserad av hur teknik, företagande och idéer kan bli till saker människor faktiskt använder. Här samlar jag vad jag utforskar och lär mig längs vägen.</span>
+              <span lang="en">I'm Elvin. I'm 15 and interested in how technology, entrepreneurship, and ideas can become things people actually use. This is where I collect what I'm exploring and learning along the way.</span>
+            </p>
+            <a class="text-link localized-copy" href="./about.html">
+              <span lang="sv">Läs mer om mig</span>
+              <span lang="en">More about me</span>
+            </a>
+          </div>
+          <dl class="home-about__facts">
+            <div>
+              <dt class="localized-copy"><span lang="sv">Utgångspunkt</span><span lang="en">Based in</span></dt>
+              <dd class="localized-copy"><span lang="sv">Sverige</span><span lang="en">Sweden</span></dd>
+            </div>
+            <div>
+              <dt class="localized-copy"><span lang="sv">Fokus</span><span lang="en">Focus</span></dt>
+              <dd class="localized-copy"><span lang="sv">Teknik &amp; företagande</span><span lang="en">Technology &amp; business</span></dd>
+            </div>
+            <div>
+              <dt class="localized-copy"><span lang="sv">Just nu</span><span lang="en">Right now</span></dt>
+              <dd class="localized-copy"><span lang="sv">Utforskar idéer</span><span lang="en">Exploring ideas</span></dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+
+      <section class="home-contact">
+        <div class="container home-contact__inner">
+          <div>
+            <p class="eyebrow localized-copy">
+              <span lang="sv">Säg hej</span>
+              <span lang="en">Say hello</span>
+            </p>
+            <h2 class="localized-copy">
+              <span lang="sv">Har du en idé att dela?</span>
+              <span lang="en">Have an idea to share?</span>
+            </h2>
+            <p class="localized-copy">
+              <span lang="sv">Jag är nyfiken på projekt, samarbeten och människor som tycker om att skapa.</span>
+              <span lang="en">I'm interested in projects, collaboration, and people who enjoy creating.</span>
+            </p>
+          </div>
+          <div class="button-row home-contact__actions">
+            <a class="button button--light localized-copy" href="./contact.html">
+              <span lang="sv">Kontakta mig</span>
+              <span lang="en">Get in touch</span>
+            </a>
+            <a class="text-link home-contact__email" href="mailto:elvinivta@gmail.com">elvinivta@gmail.com</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- main.js adds the shared site footer here. -->
+    <footer class="site-footer" data-site-footer></footer>
+
+    <!-- Starts shared navigation, translations, and the project cards. -->
+    <script type="module" src="./js/main.js"></script>
+  </body>
+</html>

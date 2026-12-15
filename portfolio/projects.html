@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="sv">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Update both values when changing the browser tab title. -->
+    <title data-title-sv="Projekt — Elvin" data-title-en="Projects — Elvin">Projekt — Elvin</title>
+    <link rel="stylesheet" href="./css/base.css">
+    <link rel="stylesheet" href="./css/components.css">
+    <link rel="stylesheet" href="./css/pages.css">
+  </head>
+  <body data-page="projects">
+    <!-- main.js adds the shared site navigation here. -->
+    <header class="site-header" data-site-header></header>
+
+    <!-- Main content for the projects overview. -->
+    <main>
+      <!-- Write copy in both languages; CSS shows the version matching html lang. -->
+      <!-- Page title and short introduction. -->
+      <section class="page-heading">
+        <div class="container">
+          <p class="eyebrow localized-copy">
+            <span lang="sv">Portfölj</span>
+            <span lang="en">Portfolio</span>
+          </p>
+          <h1 class="localized-copy">
+            <span lang="sv">Projekt</span>
+            <span lang="en">Projects</span>
+          </h1>
+          <p class="page-heading__lede localized-copy">
+            <span lang="sv">En samling projekt jag utforskar, utvecklar och lär mig av. Varje sida beskriver projektets nuvarande läge — inte en färdig produkt om den inte är det.</span>
+            <span lang="en">A collection of projects I explore, develop, and learn from. Each page describes a project's current state — not a finished product unless it is one.</span>
+          </p>
+        </div>
+      </section>
+
+      <!-- Project cards are loaded from data/projects.json. -->
+      <section class="section section--compact">
+        <div class="container">
+          <div class="projects-note">
+            <p class="localized-copy">
+              <span lang="sv">Jag håller projekten öppna medan idéerna utvecklas. Beskrivningar, bilder och tidslinjer uppdateras när det finns något konkret att visa.</span>
+              <span lang="en">I keep projects open as the ideas develop. Descriptions, images, and timelines are updated when there is something concrete to show.</span>
+            </p>
+            <p class="localized-copy">
+              <span lang="sv">Just nu finns två utforskningar: en kring samtalsgränssnitt och en kring hur inköpsinformation kan organiseras.</span>
+              <span lang="en">There are two explorations here right now: one around conversational interfaces and one around organizing purchase information.</span>
+            </p>
+          </div>
+          <div class="project-grid" data-project-grid></div>
+          <aside class="projects-cta">
+            <h2 class="localized-copy">
+              <span lang="sv">Vill du prata om ett projekt?</span>
+              <span lang="en">Want to talk about a project?</span>
+            </h2>
+            <a class="button button--primary localized-copy" href="./contact.html">
+              <span lang="sv">Hör av dig</span>
+              <span lang="en">Get in touch</span>
+            </a>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <!-- main.js adds the shared site footer here. -->
+    <footer class="site-footer" data-site-footer></footer>
+
+    <!-- Starts shared navigation, translations, and the project cards. -->
+    <script type="module" src="./js/main.js"></script>
+  </body>
+</html>
