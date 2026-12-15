@@ -68,7 +68,7 @@ portfolio/
 | **Shared navigation/footer labels and dynamic messages** | Edit the `sv` and `en` objects inside `js/i18n.js` |
 | **Add a new project** | Add a new object to the array in `data/projects.json` (see "How to add a project" below) |
 | **Change project page layouts** | Edit `css/pages.css` — the project section styles are defined there |
-| **Add images and videos** | Save Elvin's portrait as `assets/images/elvin-portrait.jpg` for the home and About pages. For project screenshots, add files to `assets/images/` and use a relative path such as `./assets/images/image-name.jpg` in the section's `src` value in `data/projects.json`. |
+| **Add images and videos** | Save Elvin's portrait as `assets/images/elvin-portrait.webp` for the home and About pages. For project screenshots, add files to `assets/images/` and use a relative path such as `./assets/images/image-name.jpg` in the section's `src` value in `data/projects.json`. |
 | **Change mobile layout** | The CSS already has responsive rules in `css/components.css` and `css/pages.css` for screens narrower than 760px. You can adjust the grid columns, font sizes, or spacing there |
 | **Footer text** | Change the `footer.role` entry in `js/i18n.js` (the shared footer is inserted by `main.js`) |
 
